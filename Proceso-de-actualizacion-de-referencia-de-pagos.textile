@@ -1,0 +1,19 @@
+Este es el sql que se debe correr, se tiene que cambiar el mes para que mantenga la referencia. 
+
+bq. 
+
+UPDATE p
+SET p.VALO_NUM = mp.operacion_Relacionada
+FROM pagos p
+INNER JOIN COMP_EMITIDOS c
+    ON c.TIPO = p.TIPO 
+    AND c.NUM = p.NUM
+INNER JOIN proceso_conciliacion_mp mp
+    ON c.RECI_NUME = mp.IS_order
+    AND p.IMPORTE = ABS(mp.Importe)
+    AND mp.Cr_Db = 'credit'
+WHERE 
+    c.TIPO = 'ATT'
+    AND YEAR(c.FECHA) = 2024
+    AND MONTH(c.FECHA) = 11
+    AND p.VALO_NUM = '0'; 
