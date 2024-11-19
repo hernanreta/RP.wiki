@@ -75,7 +75,7 @@ fc_a_default | Tipo de Factura B
 store_id |  
 base |  
 tag_d | PEN
-apertura_cde | Cuando es S, el SP de anticipos genera una factura adicional con el   anticipo
+apertura_cde | Cuando es S, el SP de anticipos genera una factura adicional con el anticipo. Si es N, carga el CDE en la misma factura
 tipo_compro_cde | Tipo de comprobante, que va a usar el SP cuando se hace una factura   diferente a la venta con el anticipo
 tipo_anticipo | Tipo de anticipo
 
