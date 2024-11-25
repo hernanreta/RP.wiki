@@ -1,1 +1,0 @@
-Se detalla la documentación del Cashflow
