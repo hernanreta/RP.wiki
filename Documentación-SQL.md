@@ -1,1 +1,1 @@
-Prueba
+Se detalla la documentación SQL
